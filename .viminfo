@@ -14,12 +14,12 @@
 $
 
 # Command Line History (newest to oldest):
+:wq!
+|2,0,1795885878,,"wq!"
 :wq!\
 |2,0,1795846272,,"wq!\\"
 :wq
 |2,0,1795846266,,"wq"
-:wq!
-|2,0,1795846226,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -32,26 +32,151 @@ $
 # Registers:
 
 # File marks:
-'0  23  0  /home/jenkins/file.txt
-|4,48,23,0,1795848084,"/home/jenkins/file.txt"
-'1  23  0  /home/jenkins/file.txt
-|4,49,23,0,1795848084,"/home/jenkins/file.txt"
-'2  8  0  ~/jenkins-backups
-|4,50,8,0,1795848083,"~/jenkins-backups"
+'0  32  0  ~/Jenkinsfile
+|4,48,32,0,1795885878,"~/Jenkinsfile"
+'1  11  1  ~/test.sh
+|4,49,11,1,1795885856,"~/test.sh"
+'2  10  6  ~/index.html
+|4,50,10,6,1795885837,"~/index.html"
+'3  23  0  /home/jenkins/file.txt
+|4,51,23,0,1795848084,"/home/jenkins/file.txt"
+'4  23  0  /home/jenkins/file.txt
+|4,52,23,0,1795848084,"/home/jenkins/file.txt"
+'5  8  0  ~/jenkins-backups
+|4,53,8,0,1795848083,"~/jenkins-backups"
 
 # Jumplist (newest first):
+-'  32  0  ~/Jenkinsfile
+|4,39,32,0,1795885878,"~/Jenkinsfile"
+-'  1  0  ~/Jenkinsfile
+|4,39,1,0,1795885866,"~/Jenkinsfile"
+-'  11  1  ~/test.sh
+|4,39,11,1,1795885856,"~/test.sh"
+-'  11  1  ~/test.sh
+|4,39,11,1,1795885856,"~/test.sh"
+-'  1  0  ~/test.sh
+|4,39,1,0,1795885847,"~/test.sh"
+-'  1  0  ~/test.sh
+|4,39,1,0,1795885847,"~/test.sh"
+-'  10  6  ~/index.html
+|4,39,10,6,1795885837,"~/index.html"
+-'  10  6  ~/index.html
+|4,39,10,6,1795885837,"~/index.html"
+-'  10  6  ~/index.html
+|4,39,10,6,1795885837,"~/index.html"
+-'  10  6  ~/index.html
+|4,39,10,6,1795885837,"~/index.html"
+-'  1  0  ~/index.html
+|4,39,1,0,1795885827,"~/index.html"
+-'  1  0  ~/index.html
+|4,39,1,0,1795885827,"~/index.html"
+-'  1  0  ~/index.html
+|4,39,1,0,1795885827,"~/index.html"
+-'  1  0  ~/index.html
+|4,39,1,0,1795885827,"~/index.html"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
+-'  23  0  /home/jenkins/file.txt
+|4,39,23,0,1795848084,"/home/jenkins/file.txt"
 -'  23  0  /home/jenkins/file.txt
 |4,39,23,0,1795848084,"/home/jenkins/file.txt"
 -'  23  0  /home/jenkins/file.txt
 |4,39,23,0,1795848084,"/home/jenkins/file.txt"
 -'  8  0  ~/jenkins-backups
 |4,39,8,0,1795848083,"~/jenkins-backups"
+-'  8  0  ~/jenkins-backups
+|4,39,8,0,1795848083,"~/jenkins-backups"
+-'  8  0  ~/jenkins-backups
+|4,39,8,0,1795848083,"~/jenkins-backups"
+-'  8  0  ~/jenkins-backups
+|4,39,8,0,1795848083,"~/jenkins-backups"
+-'  8  0  ~/jenkins-backups
+|4,39,8,0,1795848083,"~/jenkins-backups"
+-'  8  0  ~/jenkins-backups
+|4,39,8,0,1795848083,"~/jenkins-backups"
+-'  8  0  ~/jenkins-backups
+|4,39,8,0,1795848083,"~/jenkins-backups"
+-'  8  0  ~/jenkins-backups
+|4,39,8,0,1795848083,"~/jenkins-backups"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846264,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846264,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846264,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846264,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846264,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846264,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846264,"/home/jenkins/file.txt"
 -'  1  0  /home/jenkins/file.txt
 |4,39,1,0,1795846264,"/home/jenkins/file.txt"
 -'  1  0  /home/jenkins/file.txt
 |4,39,1,0,1795846193,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846193,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846193,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846193,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846193,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846193,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846193,"/home/jenkins/file.txt"
+-'  1  0  /home/jenkins/file.txt
+|4,39,1,0,1795846193,"/home/jenkins/file.txt"
 
 # History of marks within files (newest to oldest):
+
+> ~/Jenkinsfile
+	*	1795885877	0
+	"	32	0
+	^	32	1
+	.	32	0
+	+	32	0
+
+> ~/test.sh
+	*	1795885855	0
+	"	11	1
+	^	11	2
+	.	11	1
+	+	11	1
+
+> ~/index.html
+	*	1795885835	0
+	"	10	6
+	^	10	7
+	.	10	6
+	+	10	6
 
 > /home/jenkins/file.txt
 	*	1795848084	0
