@@ -1,0 +1,6 @@
+my-project/
+│
+├── index.html
+├── style.css
+├── app.js
+└── Jenkinsfile
