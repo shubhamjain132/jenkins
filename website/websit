@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Jenkins Project</title>
+    <style>
+        body {
+            background-color: #eaf2f8;
+            font-family: Arial;
+            text-align: center;
+            padding: 60px;
+        }
+        h1 {
+            color: #1565c0;
+        }
+        p {
+            font-size: 20px;
+            color: #333;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 500px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Hello Shubham!</h1>
+        <h2>Welcome to DevOps Practice</h2>
+        <p>This website is deployed using Jenkins.</p>
+        <p>GitHub + Jenkins + CI/CD Pipeline</p>
+        <h3>Build Status: Successful</h3>
+    </div>
+</body>
+</html>
